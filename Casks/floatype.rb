@@ -1,6 +1,6 @@
 cask "floatype" do
-  version "0.1.25,3.35.6354"
-  sha256 "13a268f9b79b6516bce18fe5791ce8bec0347a6b650b1b757697f6d87999c81e"
+  version "0.1.26,3.35.6354"
+  sha256 "1a0c0b4da9c321dee5b0d5e9c3593ed37e04eaee0cdd41050292952b78599ff7"
 
   url "https://github.com/floatype/floatype/releases/download/v#{version.csv.first}/floatype-#{version.csv.first}+mozc.#{version.csv.second}.pkg"
   name "Floatype"
